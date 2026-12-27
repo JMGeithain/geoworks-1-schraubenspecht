@@ -1,0 +1,5 @@
+format dos com
+option quiet, nodefaultlibs, map=out/specht.map
+name out/specht.com
+file out/geruest.obj
+file out/specht.obj

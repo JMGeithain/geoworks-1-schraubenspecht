@@ -1,0 +1,32 @@
+Schraubenspecht fuer GeoWorks 1 - Version 1.0
+=============================================
+
+Bunte Hoelzer sind auf ein Brett geschraubt. Versetze die Schrauben, bis
+alle heruntergefallen sind. 48 Bretter; Specht und Holzwurm schauen zu.
+
+Installation
+  GeoWorks beenden, SPECHT.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Schraubenspecht" doppelklicken.
+
+Bedienung
+  Klick auf Schraube, dann Loch  versetzen (oder hinueberziehen)
+  Pfeiltasten, Leertaste         auswaehlen, nehmen und setzen
+  Esc                            Schraube wieder hineindrehen
+  Z, Ruecktaste                  Zug zuruecknehmen
+  H                              Tipp
+  D                              Zusatzloch bohren (einmal je Brett)
+  L                              Loesung vorfuehren
+  N, F2                          Brett von vorn
+  B                              Brett auswaehlen
+  T                              Toene ein / aus
+  V                              volle Fenstergroesse
+  F3                             Verlassen
+
+Farben
+  Mit einem Bildschirmtreiber fuer 32K, 64K oder mehr Farben erscheint das
+  Spiel in vollen Farben, sonst in den 16 GEOS-Farben. Umschalten: Menue
+  Optionen. Mit 16 Farben laeuft es auf langsamen Rechnern schneller.
+
+Sterne und Optionen: GEOWORKS\STATE\SPECHT.SAV
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.

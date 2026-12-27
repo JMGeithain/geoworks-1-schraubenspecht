@@ -1,0 +1,51 @@
+# Schraubenspecht Hilfe -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "C " Fortsetzung einer
+# Aufzaehlung, "S " hervorgehobene Zeile, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WORUM GEHT ES?
+T Auf dem Brett sind bunte Hölzer festgeschraubt. Versetze die Schrauben,
+T bis alle Hölzer heruntergefallen sind.
+
+H SO GEHT ES
+B Klick auf eine Schraube und dann auf ein freies Loch. Du kannst die Schraube
+C auch mit gedrückter Maustaste hinüberziehen.
+B Sitzt ein Holz an zwei Schrauben, ist es fest. An einer Schraube pendelt
+C es, ohne Schraube fällt es.
+B Eine Schraube passt nur, wo kein Holz im Weg ist oder wo ein Loch des
+C Holzes genau über dem Loch im Brett liegt. Freie Löcher leuchten.
+B Fallende Hölzer prallen an Schrauben ab und können an ihnen hängen bleiben.
+
+H WENN DU NICHT WEITERKOMMST
+B Zurück nimmt den letzten Zug zurück, bis zu 60 Züge.
+B Tipp zeigt die nächste Schraube und ihr Loch. Bist du vom Weg abgekommen,
+C sagt dir der Specht, wie viele Züge zurück es weitergeht; noch einmal
+C Tipp nimmt sie zurück.
+B Bohren: Der Specht bohrt ein Zusatzloch, einmal je Brett. Es ist mit
+C einem gestrichelten Kreis angezeichnet.
+B Lösung vorführen im Menü Spiel zeigt den ganzen Weg. Ein Klick auf ein
+C Loch bricht ab, und du machst selbst weiter.
+
+H STERNE
+T Drei Sterne gibt es ohne Tipp und Bohren mit höchstens zwei Zügen über dem
+T Ziel. Es gibt 48 Bretter; offen ist immer das erste ungelöste und die zwei
+T danach.
+
+H TASTEN
+B Pfeiltasten: Loch auswählen. Leertaste oder Eingabe: Schraube nehmen und setzen.
+B Esc: Schraube wieder hineindrehen. Z oder Rücktaste: Zug zurücknehmen.
+B H: Tipp. D: Zusatzloch bohren. L: Lösung vorführen.
+B N oder F2: Brett von vorn. B: Brett auswählen.
+B V: volle Fenstergröße. T: Töne ein oder aus.
+
+H MENÜ OPTIONEN
+B Töne, freie Löcher zeigen, Holzwurm, Schmetterling und Wolken: jeweils ein-
+C oder ausschalten.
+B 16 Farben / viele Farben: Mit einem Bildschirmtreiber für 32K, 64K oder
+C mehr Farben zeigt das Spiel feine Farbtöne. Das erkennt es selbst; hier
+C lässt es sich umschalten, zum Beispiel für einen langsamen Rechner.
+
+H SPIELSTAND
+T Sterne, das letzte Brett und die Optionen stehen in
+T GEOWORKS\STATE\SPECHT.SAV.
